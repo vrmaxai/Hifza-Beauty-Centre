@@ -57,7 +57,7 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Hifza+Beauty+Centre+Shop+no+114+Jahangirabad+market+near+bazaar+wali+masjid+Bhopal+Madhya+Pradesh+462008",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/hifzabeautycenter?knvt=Zzg1NjZ6cHRoOXFi",
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
